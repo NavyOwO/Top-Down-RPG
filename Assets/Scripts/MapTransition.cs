@@ -1,12 +1,5 @@
-using System;
-using System.Collections;
-using System.Threading;
 using Unity.Cinemachine;
-using Unity.VisualScripting;
-using UnityEditor;
-using UnityEditor.Embree;
 using UnityEngine;
-using UnityEngine.Tilemaps;
 
 public class MapTransition : MonoBehaviour {
     [SerializeField] PolygonCollider2D mapBoundry;

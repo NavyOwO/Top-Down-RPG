@@ -1,9 +1,4 @@
-using NUnit.Framework;
-using NUnit.Framework.Internal.Execution;
 using System.Collections.Generic;
-using Unity.VisualScripting.ReorderableList;
-using UnityEditor;
-using System.Collections;
 using UnityEngine;
 
 public class InventoryController : MonoBehaviour
@@ -134,7 +129,7 @@ public class InventoryController : MonoBehaviour
                     GameObject item = Instantiate(ItemPrefab, slot.transform);
                     item.GetComponent<RectTransform>().anchoredPosition = Vector2.zero;
                     Item itemComponent = item.GetComponent<Item>();
-                    if (itemComponent != null & data.quantity > 1) {
+                    if (itemComponent != null && data.quantity > 1) {
                         itemComponent.quantity = data.quantity;
                         itemComponent.UpdateQuantityDisplay();
                     }

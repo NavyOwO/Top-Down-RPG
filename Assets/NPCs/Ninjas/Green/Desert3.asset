@@ -32,18 +32,18 @@ MonoBehaviour:
   - dialogueIndex: 2
     choices:
     - ????
-    nextDialogueIndexes: 02000000
+    nextDialogueIndexes: 03000000
     eventIds:
     - go_arena
   - dialogueIndex: 3
     choices:
     - '[Fight Him]'
-    nextDialogueIndexes: 03000000
+    nextDialogueIndexes: 04000000
     eventIds:
     - start_fight
   - dialogueIndex: 5
     choices:
     - Go again
-    nextDialogueIndexes: 02000000
+    nextDialogueIndexes: 03000000
     eventIds:
     - go_arena
