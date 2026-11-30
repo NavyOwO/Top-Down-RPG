@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00ae80bd04968ce43b44a460da8d71e3, type: 3}
+  m_Name: Desert4
+  m_EditorClassIdentifier: Assembly-CSharp::NPCDialogue
+  npcName: Ninja
+  npcPortrait: {fileID: -7527145504033472756, guid: a3d51b86bdf77944c9d86a11ded9cad5, type: 3}
+  dialogueLines:
+  - Hey! Stop right there.
+  - The super duper secret ninja hideout is up ahead; and the sensei is NOT happy
+    with you
+  - I really don't want you to have to fight him - please leave while you can
+  - So you dont want to leave then. Fine, I see how it is
+  - Okay okay okay... you seem worthy enough to fight the math sensei
+  - Looks like you were never worthy after all!
+  autoProgressLines: 010100000000
+  endDialogueLines: 000000000101
+  autoProgressDelay: 2
+  typingSpeed: 0.06
+  voiceSound: {fileID: 8300000, guid: 132e00ede82104b47bad90f679d6f029, type: 3}
+  voicecPitch: 0.65
+  choices:
+  - dialogueIndex: 2
+    choices:
+    - Leave?
+    nextDialogueIndexes: 03000000
+    eventIds:
+    - go_arena
+  - dialogueIndex: 3
+    choices:
+    - '[Fight Him]'
+    nextDialogueIndexes: 04000000
+    eventIds:
+    - start_fight
+  - dialogueIndex: 5
+    choices:
+    - Go again
+    nextDialogueIndexes: 03000000
+    eventIds:
+    - go_arena
