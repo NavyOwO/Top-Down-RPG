@@ -98009,7 +98009,7 @@ MonoBehaviour:
   player:
     name: Sir Addsalot
     maxHP: 20
-    attack: 30000
+    attack: 3
     hp: 0
     hpSlider: {fileID: 1567627921}
   defaultEnemy:
