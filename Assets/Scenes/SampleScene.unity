@@ -162224,7 +162224,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   dialogueData: {fileID: 11400000, guid: 2a26445a12ea3f946bedb5f03eb619cc, type: 2}
-  removeAfterDialogue: 1
+  removeAfterDialogue: 0
   sideNPC: {fileID: 0}
   battleEnemy:
     name: Enemy
